@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom xmlns="http://cyclonedx.org/schema/bom/1.4" version="1" serialNumber="urn:uuid:94b4b313-d8f0-42ce-bb85-dea534ea8346">
+  <metadata>
+    <timestamp>2025-11-18T06:51:29.129Z</timestamp>
+    <tools>
+      <tool>
+        <vendor>@cyclonedx</vendor>
+        <name>webpack-plugin</name>
+        <version>3.5.0</version>
+        <externalReferences>
+          <reference type="vcs">
+            <url>git+https://github.com/CycloneDX/cyclonedx-webpack-plugin.git</url>
+            <comment>as detected from PackageJson property "repository.url"</comment>
+          </reference>
+          <reference type="website">
+            <url>https://github.com/CycloneDX/cyclonedx-webpack-plugin#readme</url>
+            <comment>as detected from PackageJson property "homepage"</comment>
+          </reference>
+          <reference type="issue-tracker">
+            <url>https://github.com/CycloneDX/cyclonedx-webpack-plugin/issues</url>
+            <comment>as detected from PackageJson property "bugs.url"</comment>
+          </reference>
+        </externalReferences>
+      </tool>
+      <tool>
+        <vendor>@cyclonedx</vendor>
+        <name>cyclonedx-library</name>
+        <version>1.14.0</version>
+        <externalReferences>
+          <reference type="vcs">
+            <url>git+https://github.com/CycloneDX/cyclonedx-javascript-library.git</url>
+            <comment>as detected from PackageJson property "repository.url"</comment>
+          </reference>
+          <reference type="website">
+            <url>https://github.com/CycloneDX/cyclonedx-javascript-library#readme</url>
+            <comment>as detected from PackageJson property "homepage"</comment>
+          </reference>
+          <reference type="issue-tracker">
+            <url>https://github.com/CycloneDX/cyclonedx-javascript-library/issues</url>
+            <comment>as detected from PackageJson property "bugs.url"</comment>
+          </reference>
+        </externalReferences>
+      </tool>
+    </tools>
+    <component type="application" bom-ref="pkg:npm/kalyani-iot-ppc-machining-ppc_machine_capacity@0.0.1">
+      <name>kalyani-iot-ppc-machining-ppc_machine_capacity</name>
+      <version>0.0.1</version>
+      <licenses>
+        <license>
+          <name>UNLICENSED</name>
+        </license>
+      </licenses>
+      <purl>pkg:npm/kalyani-iot-ppc-machining-ppc_machine_capacity@0.0.1</purl>
+    </component>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="pkg:npm/react-router-dom@6.30.2?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/react-router-dom">
+      <author>Remix Software</author>
+      <name>react-router-dom</name>
+      <version>6.30.2</version>
+      <description>Declarative routing for React web applications</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/react-router-dom@6.30.2?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/react-router-dom</purl>
+      <externalReferences>
+        <reference type="vcs">
+          <url>git+https://github.com/remix-run/react-router.git#packages/react-router-dom</url>
+          <comment>as detected from PackageJson property "repository.url" and "repository.directory"</comment>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/remix-run/react-router#readme</url>
+          <comment>as detected from PackageJson property "homepage"</comment>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/remix-run/react-router/issues</url>
+          <comment>as detected from PackageJson property "bugs.url"</comment>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:npm/chart.js@4.5.1?vcs_url=git%2Bhttps%3A//github.com/chartjs/Chart.js.git">
+      <name>chart.js</name>
+      <version>4.5.1</version>
+      <description>Simple HTML5 charts using the canvas element.</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/chart.js@4.5.1?vcs_url=git%2Bhttps%3A//github.com/chartjs/Chart.js.git</purl>
+      <externalReferences>
+        <reference type="vcs">
+          <url>git+https://github.com/chartjs/Chart.js.git</url>
+          <comment>as detected from PackageJson property "repository.url"</comment>
+        </reference>
+        <reference type="website">
+          <url>https://www.chartjs.org</url>
+          <comment>as detected from PackageJson property "homepage"</comment>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/chartjs/Chart.js/issues</url>
+          <comment>as detected from PackageJson property "bugs.url"</comment>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:npm/react-chartjs-2@5.3.1?vcs_url=git%2Bhttps%3A//github.com/reactchartjs/react-chartjs-2.git">
+      <author>Jeremy Ayerst</author>
+      <name>react-chartjs-2</name>
+      <version>5.3.1</version>
+      <description>React components for Chart.js</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/react-chartjs-2@5.3.1?vcs_url=git%2Bhttps%3A//github.com/reactchartjs/react-chartjs-2.git</purl>
+      <externalReferences>
+        <reference type="vcs">
+          <url>git+https://github.com/reactchartjs/react-chartjs-2.git</url>
+          <comment>as detected from PackageJson property "repository.url"</comment>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/reactchartjs/react-chartjs-2</url>
+          <comment>as detected from PackageJson property "homepage"</comment>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/reactchartjs/react-chartjs-2/issues</url>
+          <comment>as detected from PackageJson property "bugs.url"</comment>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:npm/chartjs-plugin-annotation@3.1.0?vcs_url=git%2Bhttps%3A//github.com/chartjs/chartjs-plugin-annotation.git">
+      <author>Evert Timberg</author>
+      <name>chartjs-plugin-annotation</name>
+      <version>3.1.0</version>
+      <description>Annotations for Chart.js</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/chartjs-plugin-annotation@3.1.0?vcs_url=git%2Bhttps%3A//github.com/chartjs/chartjs-plugin-annotation.git</purl>
+      <externalReferences>
+        <reference type="vcs">
+          <url>git+https://github.com/chartjs/chartjs-plugin-annotation.git</url>
+          <comment>as detected from PackageJson property "repository.url"</comment>
+        </reference>
+        <reference type="website">
+          <url>https://www.chartjs.org/chartjs-plugin-annotation/index</url>
+          <comment>as detected from PackageJson property "homepage"</comment>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/chartjs/chartjs-plugin-annotation/issues</url>
+          <comment>as detected from PackageJson property "bugs.url"</comment>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:npm/chartjs-plugin-datalabels@2.2.0?vcs_url=git%2Bhttps%3A//github.com/chartjs/chartjs-plugin-datalabels.git">
+      <name>chartjs-plugin-datalabels</name>
+      <version>2.2.0</version>
+      <description>Chart.js plugin to display labels on data elements</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/chartjs-plugin-datalabels@2.2.0?vcs_url=git%2Bhttps%3A//github.com/chartjs/chartjs-plugin-datalabels.git</purl>
+      <externalReferences>
+        <reference type="vcs">
+          <url>git+https://github.com/chartjs/chartjs-plugin-datalabels.git</url>
+          <comment>as detected from PackageJson property "repository.url"</comment>
+        </reference>
+        <reference type="website">
+          <url>https://chartjs-plugin-datalabels.netlify.app</url>
+          <comment>as detected from PackageJson property "homepage"</comment>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/chartjs/chartjs-plugin-datalabels/issues</url>
+          <comment>as detected from PackageJson property "bugs.url"</comment>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:npm/style-loader@3.3.2?vcs_url=git%2Bhttps%3A//github.com/webpack-contrib/style-loader.git">
+      <author>Tobias Koppers @sokra</author>
+      <name>style-loader</name>
+      <version>3.3.2</version>
+      <description>style loader module for webpack</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/style-loader@3.3.2?vcs_url=git%2Bhttps%3A//github.com/webpack-contrib/style-loader.git</purl>
+      <externalReferences>
+        <reference type="vcs">
+          <url>git+https://github.com/webpack-contrib/style-loader.git</url>
+          <comment>as detected from PackageJson property "repository.url"</comment>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/webpack-contrib/style-loader</url>
+          <comment>as detected from PackageJson property "homepage"</comment>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/webpack-contrib/style-loader/issues</url>
+          <comment>as detected from PackageJson property "bugs.url"</comment>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:npm/webui-package-base@1.0.0">
+      <author>CONTACT Software</author>
+      <name>webui-package-base</name>
+      <version>1.0.0</version>
+      <description>shared npm dependencies</description>
+      <licenses>
+        <license>
+          <name>UNLICENSED</name>
+        </license>
+      </licenses>
+      <purl>pkg:npm/webui-package-base@1.0.0</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/react@19.2.0?vcs_url=git%2Bhttps%3A//github.com/facebook/react.git#packages/react">
+      <name>react</name>
+      <version>19.2.0</version>
+      <description>React is a JavaScript library for building user interfaces.</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/react@19.2.0?vcs_url=git%2Bhttps%3A//github.com/facebook/react.git#packages/react</purl>
+      <externalReferences>
+        <reference type="vcs">
+          <url>git+https://github.com/facebook/react.git#packages/react</url>
+          <comment>as detected from PackageJson property "repository.url" and "repository.directory"</comment>
+        </reference>
+        <reference type="website">
+          <url>https://react.dev/</url>
+          <comment>as detected from PackageJson property "homepage"</comment>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/facebook/react/issues</url>
+          <comment>as detected from PackageJson property "bugs.url"</comment>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:npm/css-loader@6.7.3?vcs_url=git%2Bhttps%3A//github.com/webpack-contrib/css-loader.git">
+      <author>Tobias Koppers @sokra</author>
+      <name>css-loader</name>
+      <version>6.7.3</version>
+      <description>css loader module for webpack</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/css-loader@6.7.3?vcs_url=git%2Bhttps%3A//github.com/webpack-contrib/css-loader.git</purl>
+      <externalReferences>
+        <reference type="vcs">
+          <url>git+https://github.com/webpack-contrib/css-loader.git</url>
+          <comment>as detected from PackageJson property "repository.url"</comment>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/webpack-contrib/css-loader</url>
+          <comment>as detected from PackageJson property "homepage"</comment>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/webpack-contrib/css-loader/issues</url>
+          <comment>as detected from PackageJson property "bugs.url"</comment>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:npm/react-router@6.30.2?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/react-router">
+      <author>Remix Software</author>
+      <name>react-router</name>
+      <version>6.30.2</version>
+      <description>Declarative routing for React</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/react-router@6.30.2?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/react-router</purl>
+      <externalReferences>
+        <reference type="vcs">
+          <url>git+https://github.com/remix-run/react-router.git#packages/react-router</url>
+          <comment>as detected from PackageJson property "repository.url" and "repository.directory"</comment>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/remix-run/react-router#readme</url>
+          <comment>as detected from PackageJson property "homepage"</comment>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/remix-run/react-router/issues</url>
+          <comment>as detected from PackageJson property "bugs.url"</comment>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:npm/%40kurkle/color@0.3.4?vcs_url=git%2Bhttps%3A//github.com/kurkle/color.git">
+      <author>Jukka Kurkela</author>
+      <group>@kurkle</group>
+      <name>color</name>
+      <version>0.3.4</version>
+      <description>css color parsing, manupulation and conversion</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/%40kurkle/color@0.3.4?vcs_url=git%2Bhttps%3A//github.com/kurkle/color.git</purl>
+      <externalReferences>
+        <reference type="vcs">
+          <url>git+https://github.com/kurkle/color.git</url>
+          <comment>as detected from PackageJson property "repository.url"</comment>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/kurkle/color#readme</url>
+          <comment>as detected from PackageJson property "homepage"</comment>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/kurkle/color/issues</url>
+          <comment>as detected from PackageJson property "bugs.url"</comment>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:npm/chart.js-helpers">
+      <name>chart.js-helpers</name>
+      <description>Helpers package. Exists to support bundlers without exports support such as webpack 4.</description>
+      <purl>pkg:npm/chart.js-helpers</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/%40remix-run/router@1.23.1?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/router">
+      <author>Remix Software</author>
+      <group>@remix-run</group>
+      <name>router</name>
+      <version>1.23.1</version>
+      <description>Nested/Data-driven/Framework-agnostic Routing</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/%40remix-run/router@1.23.1?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/router</purl>
+      <externalReferences>
+        <reference type="vcs">
+          <url>git+https://github.com/remix-run/react-router.git#packages/router</url>
+          <comment>as detected from PackageJson property "repository.url" and "repository.directory"</comment>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/remix-run/react-router#readme</url>
+          <comment>as detected from PackageJson property "homepage"</comment>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/remix-run/react-router/issues</url>
+          <comment>as detected from PackageJson property "bugs.url"</comment>
+        </reference>
+      </externalReferences>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="pkg:npm/kalyani-iot-ppc-machining-ppc_machine_capacity@0.0.1">
+      <dependency ref="pkg:npm/react-router-dom@6.30.2?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/react-router-dom"/>
+      <dependency ref="pkg:npm/react-router@6.30.2?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/react-router"/>
+      <dependency ref="pkg:npm/react-chartjs-2@5.3.1?vcs_url=git%2Bhttps%3A//github.com/reactchartjs/react-chartjs-2.git"/>
+      <dependency ref="pkg:npm/chart.js@4.5.1?vcs_url=git%2Bhttps%3A//github.com/chartjs/Chart.js.git"/>
+      <dependency ref="pkg:npm/webui-package-base@1.0.0"/>
+      <dependency ref="pkg:npm/chartjs-plugin-annotation@3.1.0?vcs_url=git%2Bhttps%3A//github.com/chartjs/chartjs-plugin-annotation.git"/>
+      <dependency ref="pkg:npm/chartjs-plugin-datalabels@2.2.0?vcs_url=git%2Bhttps%3A//github.com/chartjs/chartjs-plugin-datalabels.git"/>
+      <dependency ref="pkg:npm/style-loader@3.3.2?vcs_url=git%2Bhttps%3A//github.com/webpack-contrib/style-loader.git"/>
+      <dependency ref="pkg:npm/css-loader@6.7.3?vcs_url=git%2Bhttps%3A//github.com/webpack-contrib/css-loader.git"/>
+    </dependency>
+    <dependency ref="pkg:npm/react-router-dom@6.30.2?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/react-router-dom">
+      <dependency ref="pkg:npm/react-router@6.30.2?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/react-router"/>
+      <dependency ref="pkg:npm/%40remix-run/router@1.23.1?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/router"/>
+    </dependency>
+    <dependency ref="pkg:npm/chart.js@4.5.1?vcs_url=git%2Bhttps%3A//github.com/chartjs/Chart.js.git">
+      <dependency ref="pkg:npm/%40kurkle/color@0.3.4?vcs_url=git%2Bhttps%3A//github.com/kurkle/color.git"/>
+    </dependency>
+    <dependency ref="pkg:npm/react-chartjs-2@5.3.1?vcs_url=git%2Bhttps%3A//github.com/reactchartjs/react-chartjs-2.git">
+      <dependency ref="pkg:npm/react@19.2.0?vcs_url=git%2Bhttps%3A//github.com/facebook/react.git#packages/react"/>
+      <dependency ref="pkg:npm/chart.js@4.5.1?vcs_url=git%2Bhttps%3A//github.com/chartjs/Chart.js.git"/>
+    </dependency>
+    <dependency ref="pkg:npm/chartjs-plugin-annotation@3.1.0?vcs_url=git%2Bhttps%3A//github.com/chartjs/chartjs-plugin-annotation.git">
+      <dependency ref="pkg:npm/chart.js@4.5.1?vcs_url=git%2Bhttps%3A//github.com/chartjs/Chart.js.git"/>
+      <dependency ref="pkg:npm/chart.js-helpers"/>
+    </dependency>
+    <dependency ref="pkg:npm/chartjs-plugin-datalabels@2.2.0?vcs_url=git%2Bhttps%3A//github.com/chartjs/chartjs-plugin-datalabels.git">
+      <dependency ref="pkg:npm/chart.js-helpers"/>
+      <dependency ref="pkg:npm/chart.js@4.5.1?vcs_url=git%2Bhttps%3A//github.com/chartjs/Chart.js.git"/>
+    </dependency>
+    <dependency ref="pkg:npm/style-loader@3.3.2?vcs_url=git%2Bhttps%3A//github.com/webpack-contrib/style-loader.git"/>
+    <dependency ref="pkg:npm/webui-package-base@1.0.0"/>
+    <dependency ref="pkg:npm/react@19.2.0?vcs_url=git%2Bhttps%3A//github.com/facebook/react.git#packages/react"/>
+    <dependency ref="pkg:npm/css-loader@6.7.3?vcs_url=git%2Bhttps%3A//github.com/webpack-contrib/css-loader.git"/>
+    <dependency ref="pkg:npm/react-router@6.30.2?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/react-router">
+      <dependency ref="pkg:npm/%40remix-run/router@1.23.1?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/router"/>
+    </dependency>
+    <dependency ref="pkg:npm/%40kurkle/color@0.3.4?vcs_url=git%2Bhttps%3A//github.com/kurkle/color.git"/>
+    <dependency ref="pkg:npm/chart.js-helpers">
+      <dependency ref="pkg:npm/chart.js@4.5.1?vcs_url=git%2Bhttps%3A//github.com/chartjs/Chart.js.git"/>
+    </dependency>
+    <dependency ref="pkg:npm/%40remix-run/router@1.23.1?vcs_url=git%2Bhttps%3A//github.com/remix-run/react-router.git#packages/router"/>
+  </dependencies>
+</bom>
